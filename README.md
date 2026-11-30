@@ -20,7 +20,11 @@ I have completed training and specializations in:
 I am currently studying Microsoft Business Analyst and expanding my expertise in business process analysis and data\-driven decision making.
 
 ## Core Skills
-
+Leadership & Management
+ * Project Management
+ * Team Leadership
+ * Process Optimization
+ * Change Management
 - Data Analysis
 - Business Analysis
 - Power BI
